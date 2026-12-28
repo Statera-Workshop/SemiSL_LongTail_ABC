@@ -1,0 +1,17 @@
+{
+ "name": "semib_abc",
+ "group": "B5",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the reference",
+ "metric": "balanced test top-1 (36 classes, long-tailed training)",
+ "value": 0.8374,
+ "chance": 0.793,
+ "first10_loss": 3.46392,
+ "last10_loss": 0.22502,
+ "gpu_h": 0.042,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 12:29",
+ "notes": "ABC (Lee et al. 2021): auxiliary balanced classifier head on the shared features, trained on labelled crops and confident pseudo-labels with Bernoulli masks p_k = n_min / n_k (plus FixMatch on the main head); the balanced head is evaluated; Crop36-LT: 1044 labelled (max 71 / min 7 per class), 9529 unlabelled, 4000 steps; seed 777"
+}
